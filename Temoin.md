@@ -8,5 +8,5 @@ Lorsque l'athlete entre dans une zone de transition le temoin clignotte et chang
 ![diagramme de sequence d'une course](https://i.ibb.co/3hVjzr3/Course.png)
 ## Envoi des donnés
 A ce momment du projet, le temoin est programmé pour faire une course à 6 relais. Après le derniere relais le temoin s'allume en violet, ce qui nous montre que le temoin est pret a envoyer les donnés a l'ordinateur via un dock support. Il faut juste brancher le temoin au dock et utiliser l'interface graphique pour avoir les donnés enregistrés par le temoin.
-![photo du dock et temoin](https://i.ibb.co/WcBjBdk/IMG-20210427-154820.jpg)
 ![concept du dock](https://i.ibb.co/rmjJh4N/Screenshot-from-2021-04-27-15-45-02.png)
+![photo du dock et temoin](https://i.ibb.co/WcBjBdk/IMG-20210427-154820.jpg)
