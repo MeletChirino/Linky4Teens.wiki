@@ -9,7 +9,7 @@ Le modele utilise est [SB Admin2](https://startbootstrap.com/theme/sb-admin-2), 
 # Installation inital de software
 Pour installer l'interface il nous faut installer quelques programs.  C'est aussi simple que copier et coller les commands suivantes. Il faut avoir la mot de passe pour les permis de superuser.
 ```bash
-sudo apt install git python3-pip python3-venv
+sudo apt install git python3-pip python3-venv libtiff5 libopenjp2-7 libatlas-base-dev
 ```
 
 # Cloner le Repo
@@ -43,6 +43,11 @@ Finalement vous tapez la commande suivante :
 pip3 install -r requierements.txt
 ```
 Et attendez jusq'a la fin de l'installation.
+## Faire les migrations
+Maintenant il faut faire les migrations. Si le repo esti mis a jour il faut refaire les migrations.
+```bash
+python3 manage.py makemigtions && python3 manage.py migrate
+```
 # Activer l'interface
 Pour activer l'interface il faut vous placer dans le dossier `new_gui` et taper les command suivant :
 ```bash
@@ -54,7 +59,7 @@ ALLOWED_HOSTS=[]
 ```
 par
 ```python
-ALLOWED_HOSTS=['localhost']
+ALLOWED_HOSTS=['localhost', '10.20.1.1']
 ```
 # Utilisation
 ## Modifier le frontend
