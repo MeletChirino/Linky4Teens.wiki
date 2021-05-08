@@ -46,7 +46,7 @@ Et attendez jusq'a la fin de l'installation.
 ## Faire les migrations
 Maintenant il faut faire les migrations. Si le repo esti mis a jour il faut refaire les migrations.
 ```bash
-python3 manage.py makemigtions && python3 manage.py migrate
+python3 manage.py makemigrations && python3 manage.py migrate
 ```
 # Activer l'interface
 Pour activer l'interface il faut vous placer dans le dossier `new_gui` et taper les command suivant :
