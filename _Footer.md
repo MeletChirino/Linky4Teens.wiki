@@ -1,1 +1,1 @@
-Linky4Teens! Sponsored By (Université Paul Sabatier)[https://www.univ-tlse3.fr/]
+Linky4Teens! Sponsored By Université Paul Sabatier
